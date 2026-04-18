@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Assignment Dashboard</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(120deg, #798cdf, #b391d5);
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* Container */
+.container {
+  width: 65%;
+  margin: 40px auto;
+}
+
+/* Glass Card */
+.card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(15px);
+  border-radius: 18px;
+  padding: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Profile */
+.profile {
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #d4c4c5, #fad0c4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  font-weight: bold;
+  margin-right: 20px;
+  color: #333;
+}
+
+.name {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.enroll {
+  opacity: 0.8;
+  margin-top: 5px;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.2);
+  font-size: 12px;
+}
+
+/* Assignment Card */
+.assignment {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+}
+
+.icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #43e9e1, #38e2f9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+  font-weight: bold;
+  color: #000;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.subtitle {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* Button */
+.btn {
+  background: linear-gradient(135deg, #d8929e, #ff7eb3);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(255,118,136,0.5);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Profile -->
+<div class="card">
+  <div class="profile">
+    <div class="avatar">MA</div>
+    <div>
+      <div class="name">Mangukiya Archi</div>
+      <div class="enroll">Enrollment: 20230905090020</div>
+      <div class="badge">CRYPTOGRAPHY AND NETWORK SECURITY</div>
+    </div>
+  </div>
+</div>
+
+<!-- Assignment Cards -->
+<div class="card assignment">
+  <div class="left">
+    <div class="icon">1</div>
+    <div>
+      <div class="title">ALA-1</div>
+      <div class="subtitle">Digital Signature Verifier</div>
+    </div>
+  </div>
+  <button class="btn">View PDF</button>
+</div>
+
+<div class="card assignment">
+  <div class="left">
+    <div class="icon">2</div>
+    <div>
+      <div class="title">ALA-2</div>
+      <div class="subtitle">SHA Integrity Analyzer</div>
+    </div>
+  </div>
+  <button class="btn">View PDF</button>
+</div>
+
+<div class="card assignment">
+  <div class="left">
+    <div class="icon">3</div>
+    <div>
+      <div class="title">ALA-3</div>
+      <div class="subtitle">MAC-Based Message Authentication</div>
+    </div>
+  </div>
+  <button class="btn">View PDF</button>
+</div>
+
+</div>
+
+</body>
+</html>
